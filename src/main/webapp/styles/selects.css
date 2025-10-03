@@ -1,0 +1,45 @@
+#xs {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+}
+
+#xs input[type="button"] {
+    border: 2px solid #FFa8b6;
+    border-radius: 4px;
+    background-color: #a28089;
+    color: #9df9ef;
+    cursor: pointer;
+}
+#xs input[type="button"].selected {
+    background-color: green;
+    transition: ease-in-out 300ms;
+}
+
+#y {
+    border: 2px solid #FFa8b6;
+    border-radius: 4px;
+    background-color: #a28089;
+    color: #9df9ef;
+}
+
+#r {
+    border: 2px solid #FFa8b6;
+    border-radius: 4px;
+    background-color: #a28089;
+    color: #9df9ef;
+}
+
+#data-form button[type="submit"] {
+    border: 2px solid #FFa8b6;
+    border-radius: 4px;
+    background-color: #a28089;
+    color: #9df9ef;
+    width: 100%;
+    height: 2rem;
+}
+#data-form button[type="submit"]:hover {
+    background-color: #017f70;
+    transition: ease-in-out 300ms;
+}

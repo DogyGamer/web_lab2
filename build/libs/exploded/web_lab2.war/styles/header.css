@@ -1,0 +1,23 @@
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1%;
+    color: #9df9ef;
+    background-color: #a28089;
+}
+
+.navbar .lab_variant:hover {
+    color: #FFa8b6;
+    transition: ease-in-out 300ms;
+}
+
+#github {
+    color: #51e2f5;
+    text-decoration: none;
+}
+#github:hover {
+    color: #FFa8b6;
+    transition: ease 300ms;
+}
